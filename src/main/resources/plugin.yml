@@ -1,0 +1,25 @@
+name: GuardianAngel
+version: 1.0.0
+main: com.anglesmp.angel.AngelPlugin
+api-version: '1.21'
+authors: [AngleSMP]
+commands:
+  angel:
+    description: Player guardian angel command
+    usage: /angel [info|abilities|choose|toggle]
+    permission: angel.use
+  angeladmin:
+    description: Admin guardian angel command
+    usage: /angeladmin [set|reset|givexp|reload|debug]
+    permission: angel.admin
+permissions:
+  angel.use:
+    default: true
+  angel.choose:
+    default: true
+  angel.admin:
+    default: op
+  angel.set:
+    default: op
+  angel.reload:
+    default: op
