@@ -1,0 +1,23 @@
+system-enabled: true
+first-join:
+  random-element: false
+
+abilities:
+  FIRE_BLAST: { cooldown-ms: 4500, damage: 7.0, xp: 8 }
+  FIRE_DASH: { cooldown-ms: 7000, damage: 6.0, xp: 8 }
+  FLAME_AURA: { cooldown-ms: 0, damage: 1.0, xp: 0 }
+  ICE_SPIKE: { cooldown-ms: 5000, damage: 5.0, xp: 7 }
+  FREEZE: { cooldown-ms: 9000, damage: 0.0, xp: 8 }
+  WATER_WALK: { cooldown-ms: 0, damage: 0.0, xp: 0 }
+  LIGHTNING_STRIKE: { cooldown-ms: 5000, damage: 8.0, xp: 8 }
+  SPEED_BOOST: { cooldown-ms: 12000, damage: 0.0, xp: 5 }
+  STATIC_SWINGS: { cooldown-ms: 0, damage: 0.0, xp: 0 }
+  WIND_PUSH: { cooldown-ms: 5500, damage: 0.0, xp: 6 }
+  DOUBLE_JUMP: { cooldown-ms: 3500, damage: 0.0, xp: 4 }
+  FEATHER_FALL: { cooldown-ms: 0, damage: 0.0, xp: 0 }
+  EARTH_WALL: { cooldown-ms: 9000, damage: 0.0, xp: 7 }
+  STOMP: { cooldown-ms: 8000, damage: 6.0, xp: 8 }
+  STONE_SKIN: { cooldown-ms: 0, damage: 0.0, xp: 0 }
+  HEAL_WAVE: { cooldown-ms: 9000, damage: 0.0, xp: 8 }
+  BLINDNESS_FLASH: { cooldown-ms: 8500, damage: 0.0, xp: 7 }
+  HOLY_AURA: { cooldown-ms: 0, damage: 0.0, xp: 0 }
